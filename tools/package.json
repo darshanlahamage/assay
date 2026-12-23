@@ -1,1 +1,1 @@
-{ "name": "assay-ui-check", "private": true, "dependencies": { "jsdom": "24.1.3" } }
+{ "name": "assay-ui-check", "private": true, "dependencies": { "jsdom": "31.3.0" } }
